@@ -33,6 +33,11 @@ Search the file for these and replace them:
 
 Publish each page in GoHighLevel the same way as the masterclass page: one Custom Code element per funnel step.
 
+### Sales asset pages (one per case study)
+`case-studies/<name>/sales-page.html` (bill, samantha, jay, jennifer) is a single page for sales reps to send to prospects who are on the fence. It has the same headline, video and Featured In logos as the landing page, then a "More Client Stories" section with the other three case-study videos, then the testimonial wall. It has no Book a Call buttons and doesn't link to any funnel step.
+
+Publish each one in GHL as its own page (one Custom Code element). Suggested slugs: `bill-story`, `sam-story`, `jay-story`, `jennifer-story`. Nothing links to them, so any slug works.
+
 ### Before they go live
 - **Link the steps.** Links between steps must be full live URLs; plain filenames like `booking.html` break inside GHL.
   - **Bill (done):** landing https://connect.sophieorozco.com/bill-landing-page → booking https://connect.sophieorozco.com/bill-call-booking → confirmation https://connect.sophieorozco.com/bill-confirmation
