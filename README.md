@@ -21,15 +21,15 @@ Search the file for these and replace them:
 - Footer disclaimer text: to be replaced with the footer copy from Sophie's current landing page.
 - Written releases for CJ and Bill must be on file before the page runs.
 
-## Case study funnels (Bill, Samantha, Jay)
+## Case study funnels (Bill, Samantha, Jay, Jennifer)
 
-`case-studies/<name>/` holds a 3-step funnel for each of Sophie's three case-study clients. The pages use the same colors, fonts and footer as the masterclass page.
+`case-studies/<name>/` holds a 3-step funnel for each of Sophie's four case-study clients. The pages use the same colors, fonts and footer as the masterclass page.
 
 | Step | File | What it is |
 |---|---|---|
-| 1 | `landing.html` | A "Client Testimonial" eyebrow, a headline about the client's marriage transformation, their case-study video (Voomly), a **Book a Call With My Team** button, the Featured In logos and a wall of client message screenshots with a second button |
+| 1 | `landing.html` | A "Client Testimonial" eyebrow, a headline about the client's marriage transformation, their case-study video (Voomly; Jennifer's is a vertical Wistia video, `qb1eeqrbf1`), a **Book a Call With My Team** button, the Featured In logos and a wall of client message screenshots with a second button |
 | 2 | `booking.html` | The Calendly booking widget (Relationship Reset Call), what happens on the call, and a quote from the client |
-| 3 | `confirmation.html` | Same layout as the VSL funnel confirmation page: "Your Call Is Scheduled" with a check-your-inbox note, Sophie's confirmation video (Wistia), client stories (the other two case studies, short client videos and the screenshot wall), About Sophie and the podcast. Each page leaves out its own client. |
+| 3 | `confirmation.html` | Same layout as the VSL funnel confirmation page: "Your Call Is Scheduled" with a check-your-inbox note, Sophie's confirmation video (Wistia), client stories (the case-study videos, short client videos and the screenshot wall), About Sophie and the podcast. Each page leaves out its own client (Jennifer's story isn't on the VSL page, so hers keeps all of them). |
 
 Publish each page in GoHighLevel the same way as the masterclass page: one Custom Code element per funnel step.
 
@@ -38,9 +38,10 @@ Publish each page in GoHighLevel the same way as the masterclass page: one Custo
   - **Bill (done):** landing https://connect.sophieorozco.com/bill-landing-page → booking https://connect.sophieorozco.com/bill-call-booking → confirmation https://connect.sophieorozco.com/bill-confirmation
   - **Samantha (done):** landing https://connect.sophieorozco.com/sam-landing-page → booking https://connect.sophieorozco.com/sam-call-booking → confirmation https://connect.sophieorozco.com/sam-call-confirmation
   - **Jay (done):** landing https://connect.sophieorozco.com/jay-landing-page → booking https://connect.sophieorozco.com/jay-call-booking → confirmation https://connect.sophieorozco.com/jay-call-confirmation
-- **Calendly redirect.** The booking page sends people to the confirmation page itself once they book, so each funnel gets its own thank-you page. If the Calendly event type has its own "redirect after booking" setting turned on, turn it off. Bookings are tagged `utm_campaign=bill`, `samantha` or `jay`, so you can see in Calendly which funnel each one came from.
-- **Confirmation video.** Sophie's confirmation video ("Sophie VSL v1") is the Wistia media `isodmrwjhc` on all 3 confirmation pages. To change the video, replace that ID in the 2 places it appears on each page (the `<head>` script and the `<wistia-player>` tag).
+  - **Jennifer (done):** landing https://connect.sophieorozco.com/jennifer-landing-page → booking https://connect.sophieorozco.com/jennifer-call-booking → confirmation https://connect.sophieorozco.com/jennifer-call-confirmation
+- **Calendly redirect.** The booking page sends people to the confirmation page itself once they book, so each funnel gets its own thank-you page. If the Calendly event type has its own "redirect after booking" setting turned on, turn it off. Bookings are tagged `utm_campaign=bill`, `samantha`, `jay` or `jennifer`, so you can see in Calendly which funnel each one came from.
+- **Confirmation video.** Sophie's confirmation video ("Sophie VSL v1") is the Wistia media `isodmrwjhc` on all 4 confirmation pages. To change the video, replace that ID in the 2 places it appears on each page (the `<head>` script and the `<wistia-player>` tag).
 - **Tracking pixels.** Use the slot in each `<head>`. Fire the Schedule conversion on the confirmation pages.
 - **Headline options.** The comment at the top of each landing page lists alternative headlines.
-- **Permissions.** Each client must give written permission for their story and quotes to be used. All quotes come from machine transcripts (Bill: Ep 12, Samantha: YT-22, Jay: Ep 21), so check them against the audio.
+- **Permissions.** Each client must give written permission for their story and quotes to be used. All quotes come from machine transcripts (Bill: Ep 12, Samantha: YT-22, Jay: Ep 21, Jennifer: her testimonial video), so check them against the audio.
 
